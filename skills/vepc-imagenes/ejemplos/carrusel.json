@@ -1,0 +1,13 @@
+{
+  "formato": "carrusel",
+  "carpeta": "carrusel-ansiedad",
+  "firma": "Arturo Arellano · Vive el Poder del Cambio",
+  "palabras_oro": ["cambio", "estado", "cuerpo", "activan", "amor", "energía"],
+  "laminas": [
+    {"tipo": "portada", "etiqueta": "PNL en 30 segundos", "titulo": "3 formas de salir de la ansiedad sin esperar a que pase", "sub": "Guárdalo para cuando lo necesites"},
+    {"tipo": "texto", "titulo": "Tu estado no es tu destino", "cuerpo": "La emoción que sientes ahora es un estado. Y los estados se cambian desde el cuerpo, la respiración y el enfoque."},
+    {"tipo": "lista", "titulo": "Hazlo ahora", "items": ["Sacude el cuerpo 10 segundos. Rompe el patrón.", "Inhala en 4, sostén en 2, suelta en 4.", "Sonríe y levanta las cejas: tu cerebro lee tu cara."]},
+    {"tipo": "cita", "cita": "Las emociones no se esperan. Se activan.", "autor": "Arturo Arellano"},
+    {"tipo": "cierre", "cta": "COMENTA CAMBIO", "sub": "y te envío el Reto 5 días sin estrés"}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "salida": "haz-esto-conmigo.mp4",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+6%",
+  "palabras_oro": ["patrón", "conmigo", "sacúdete", "fuerte", "sonrisa", "cejas", "cambio", "amor", "energía", "activan", "reto"],
+  "escenas": [
+    {"tipo": "titulo", "lineas": [["ROMPE", "oro"], ["TU PATRÓN", "blanco"]], "sub": "en 30 segundos",
+     "voz": "¿Sientes que cada día piensas, decides y sientes lo mismo?"},
+    {"tipo": "frase", "texto": "HAZ ESTO CONMIGO", "sub": "30 segundos · ahora mismo",
+     "voz": "Rompe ese patrón ahora. Haz esto conmigo."},
+    {"tipo": "frase", "texto": "¡SACÚDETE!", "sub": "de pie · todo el cuerpo", "energia": 0.8,
+     "voz": "Ponte de pie y sacude tu cuerpo. ¡Fuerte!"},
+    {"tipo": "respira"},
+    {"tipo": "frase", "texto": "SONRÍE Y LEVANTA LAS CEJAS",
+     "voz": "Ahora, esboza una sonrisa... y levanta las cejas."},
+    {"tipo": "frase", "texto": "¡CAMBIO!", "impacto": true, "voz": "¡Cambio!", "pausa": 0.5},
+    {"tipo": "frase", "texto": "¡CAMBIO!", "impacto": true, "voz": "¡Cambio!", "pausa": 0.5},
+    {"tipo": "frase", "texto": "¡CAMBIO!", "impacto": true, "voz": "¡Cambio!", "pausa": 0.6},
+    {"tipo": "frase", "texto": "¿Qué haría EL AMOR en este momento?",
+     "voz": "Y pregúntate: ¿qué haría el amor en este momento?", "pausa": 0.8},
+    {"tipo": "frase", "texto": "Las emociones no se esperan. SE ACTIVAN.",
+     "voz": "¿Lo sentiste? Tu energía ya cambió. Las emociones no se esperan... se activan."},
+    {"tipo": "cierre", "marca": "VIVE EL PODER DEL CAMBIO", "antes": "COMENTA", "cta": "CAMBIO",
+     "sub": "y recibe el Reto 5 días sin estrés", "voz": "Comenta CAMBIO y te regalo el reto de cinco días sin estrés.", "pausa": 1.4}
+  ]
+}

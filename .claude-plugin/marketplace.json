@@ -1,0 +1,7 @@
+{
+  "name": "vepc-claude-kit",
+  "owner": { "name": "Crystal Labs" },
+  "plugins": [
+    { "name": "vepc", "source": "./", "description": "Kit VEPC de Arturo Arellano: copies, videos, imágenes, redes, WhatsApp, estrategia y reto." }
+  ]
+}
