@@ -9,7 +9,7 @@ Claude maneja las redes **dentro del Chrome de Arturo**, con sus sesiones ya abi
 
 ## Preparación (una vez)
 
-1. Instalar la extensión Claude in Chrome (claude.ai/chrome) y conectarla a esta cuenta de Claude.
+1. Conectar Claude in Chrome con Claude Code (ver `vepc-navegador`).
 2. Arturo inicia sesión en Chrome en:
    - Meta Business Suite (business.facebook.com), que maneja Instagram y Facebook juntos;
    - TikTok Studio (tiktok.com/tiktokstudio);

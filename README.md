@@ -15,7 +15,9 @@ Habilidades (*skills*) para que Claude trabaje como el equipo de contenido de **
 | `vepc-marca` | Voz, colores, logo y reglas de Arturo (base de todas) |
 | `vepc-copy` | Ganchos, guiones, pies de foto, carruseles, correos, anuncios |
 | `vepc-video` | Reels/TikTok 9:16 "Haz esto conmigo", cortes de lives, subtítulos |
-| `vepc-imagenes` | Carruseles, frases, portadas y flyers |
+| `vepc-imagenes` | Carruseles, frases, portadas y flyers con el diseño oficial VEPC |
+| `vepc-chatgpt-imagen` | Genera imágenes en ChatGPT por el navegador, subiendo el logo y las referencias |
+| `vepc-navegador` | Conecta Claude in Chrome con Claude Code y controla el navegador |
 | `vepc-redes` | Publicar, programar, comentarios y métricas con Claude in Chrome |
 | `vepc-whatsapp` | Mensajes y archivos por WhatsApp Web a quien lo pidió |
 | `vepc-estrategia` | Embudo, plan semanal y revisión de resultados |
@@ -23,7 +25,13 @@ Habilidades (*skills*) para que Claude trabaje como el equipo de contenido de **
 
 ## Instalar
 
-Elige uno de los tres caminos.
+**Todo de una vez** (kit VEPC + 102 skills extra de video, copy, anuncios, documentos y tendencias, ver [SKILLS-EXTRA.md](SKILLS-EXTRA.md)), pega esto en Claude Code:
+
+```
+Instala todo el kit VEPC: en Windows ejecuta irm https://raw.githubusercontent.com/goldminer-btc/vepc-claude-kit/main/instalar-todo.ps1 | iex (en Mac: curl -fsSL https://raw.githubusercontent.com/goldminer-btc/vepc-claude-kit/main/instalar-todo.sh | bash). Instala Node.js, Python y ffmpeg si faltan, pidiéndome permiso. Luego usa la skill vepc-inicio.
+```
+
+O solo el kit VEPC, por uno de estos caminos:
 
 ### A. Pídeselo a Claude (Claude Code, en la app de escritorio o la terminal)
 
@@ -58,7 +66,8 @@ Instala el kit VEPC: clona https://github.com/goldminer-btc/vepc-claude-kit y co
 
 - Claude Pro o Max, con Claude Code: la pestaña Code de la app de escritorio o la terminal.
 - Python 3.10 o superior y ffmpeg. La skill `vepc-inicio` los revisa y los instala.
-- Para redes y WhatsApp, la extensión [Claude in Chrome](https://claude.ai/chrome), con las sesiones abiertas por Arturo.
+- Node.js, para instalar las skills extra.
+- Para controlar el navegador (redes, WhatsApp, ChatGPT), la extensión [Claude in Chrome](https://claude.ai/chrome) conectada a Claude Code (`claude --chrome` o `/chrome`), con las sesiones abiertas por Arturo.
 
 ## Seguridad
 

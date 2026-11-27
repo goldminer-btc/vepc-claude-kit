@@ -19,6 +19,19 @@ Ejecuta estos pasos en orden y reporta a Arturo en lenguaje simple, sin tecnicis
 
 Pide permiso antes de instalar programas.
 
+## 1b. Skills extra (video, anuncios, documentos, tendencias)
+
+Pregunta a Arturo si quiere instalar las 102 skills públicas recomendadas. La lista está en `SKILLS-EXTRA.md` del repositorio: HyperFrames, Remotion, edición automática, copy, anuncios de Meta y TikTok, PDF, tendencias y más.
+
+Si dice que sí:
+
+- Windows: `irm https://raw.githubusercontent.com/goldminer-btc/vepc-claude-kit/main/instalar-todo.ps1 | iex`
+- Mac: `curl -fsSL https://raw.githubusercontent.com/goldminer-btc/vepc-claude-kit/main/instalar-todo.sh | bash`
+
+Necesita Node.js (`node --version`). Si falta: `winget install OpenJS.NodeJS.LTS` en Windows o `brew install node` en Mac.
+
+Al terminar, Claude Code debe reiniciarse para ver las skills nuevas.
+
 ## 2. Carpeta de trabajo
 
 Crea `Documentos/VEPC-Contenido/` con estas subcarpetas:
@@ -43,10 +56,15 @@ fecha,red,nombre,usuario_o_numero,envio
 
 ## 4. Navegador
 
-Explica que para publicar y enviar mensajes necesita:
+Sigue la skill `vepc-navegador` para conectar Claude in Chrome con Claude Code, y haz la prueba de abrir una página.
 
-- la extensión **Claude in Chrome**, de claude.ai/chrome;
-- haber iniciado sesión en Meta Business Suite, TikTok, YouTube y WhatsApp Web.
+Después, Arturo inicia sesión en:
+
+- Meta Business Suite;
+- TikTok;
+- YouTube;
+- WhatsApp Web;
+- ChatGPT.
 
 Claude no escribe contraseñas y siempre pide aprobación antes de publicar o enviar.
 
@@ -56,6 +74,7 @@ Claude no escribe contraseñas y siempre pide aprobación antes de publicar o en
 - "Hazme un video de 'Haz esto conmigo' sobre el enojo."
 - "Convierte este live en 5 cortes para Reels."
 - "Hazme un carrusel sobre cómo soltar a un ex."
+- "Entra a ChatGPT y genera una portada con mi logo para el video de mañana."
 - "Escribe 5 ganchos para un video de ansiedad."
 - "Programa los posts de la semana en Instagram y Facebook."
 - "Revisa los comentarios y mándales el reto a quienes escribieron CAMBIO."

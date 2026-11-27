@@ -1,13 +1,14 @@
 {
-  "formato": "carrusel",
+  "formato": "cuadrado",
   "carpeta": "carrusel-ansiedad",
-  "firma": "Arturo Arellano · Vive el Poder del Cambio",
-  "palabras_oro": ["cambio", "estado", "cuerpo", "activan", "amor", "energía"],
+  "web": "viveelpoderdelcambio.lovable.app",
   "laminas": [
-    {"tipo": "portada", "etiqueta": "PNL en 30 segundos", "titulo": "3 formas de salir de la ansiedad sin esperar a que pase", "sub": "Guárdalo para cuando lo necesites"},
-    {"tipo": "texto", "titulo": "Tu estado no es tu destino", "cuerpo": "La emoción que sientes ahora es un estado. Y los estados se cambian desde el cuerpo, la respiración y el enfoque."},
-    {"tipo": "lista", "titulo": "Hazlo ahora", "items": ["Sacude el cuerpo 10 segundos. Rompe el patrón.", "Inhala en 4, sostén en 2, suelta en 4.", "Sonríe y levanta las cejas: tu cerebro lee tu cara."]},
-    {"tipo": "cita", "cita": "Las emociones no se esperan. Se activan.", "autor": "Arturo Arellano"},
-    {"tipo": "cierre", "cta": "COMENTA CAMBIO", "sub": "y te envío el Reto 5 días sin estrés"}
+    {"tipo": "portada", "titulo": "¿Y si la ansiedad no eres tú… *sino tu programación?*", "sub": "Desliza y prueba 3 técnicas que cambian tu estado en 30 segundos."},
+    {"tipo": "lista", "titulo": "¿Te suena *familiar?*", "items": ["Estrés que no te suelta", "Pensamientos que dan vueltas en la noche", "Reaccionar y luego arrepentirte", "Vivir en “modo supervivencia”"], "remate": "No te falta fuerza de voluntad.\nEs programación."},
+    {"tipo": "texto", "titulo": "Tu estado *no es* tu destino", "cuerpo": "La emoción que sientes ahora es un estado. Y los estados se cambian desde la *Triada*: postura, enfoque y lenguaje."},
+    {"tipo": "tarjetas", "titulo": "Hazlo *ahora*", "items": ["Sacude el cuerpo 10 segundos", "Inhala 4, sostén 2, suelta 4", "Sonríe y levanta las cejas"]},
+    {"tipo": "cintas", "titulo": "Avanza como en artes marciales: *por cintas*", "cuerpo": "Cada cinta es un nivel de dominio: desde liberarte del estrés hasta dominar los 5 niveles de la realidad."},
+    {"tipo": "cita", "titulo": "Lo que repite *Arturo*", "cita": "Las emociones no se esperan. Se activan.", "autor": "Arturo Arellano"},
+    {"tipo": "cierre", "titulo": "Tu Próximo Paso", "cuerpo": "Comenta *CAMBIO* y recibe gratis el Reto 5 días sin estrés.", "boton": "QUIERO VIVIR EL PODER DEL CAMBIO"}
   ]
 }

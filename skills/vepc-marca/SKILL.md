@@ -45,21 +45,51 @@ Esta es la base de todas las demás skills `vepc-*`. Todo lo que salga para rede
 
 ## Identidad visual
 
+### Estilo oficial (carruseles, posts, flyers, documentos)
+
+Es el que ya usan los carruseles y materiales de VEPC. Hay referencias en `assets/referencias/`; míralas antes de diseñar.
+
 | Uso | Color | Hex |
 |---|---|---|
-| Fondo principal (azul real) | azul real | `#0A3ED6` |
-| Fondo profundo / bordes | azul noche | `#020A34` |
-| Acento, palabras clave, botones | oro | `#F2B73D` |
-| Brillo del oro, títulos | oro claro | `#FFE08C` |
-| Texto secundario | plata | `#E8EEFF` |
+| Fondo | azul marino | `#233262` |
+| Fondo profundo / degradado | marino oscuro | `#18244A` |
+| Acento: palabras clave, checks, botones, contador | amarillo VEPC | `#E9CA00` |
 | Texto principal | blanco | `#FFFFFF` |
+| Texto secundario | gris azulado | `#B3BCCD` |
 
-- **Tipografía:** Montserrat (Google Fonts, licencia libre).
-  - Black: títulos.
-  - ExtraBold: frases.
-  - SemiBold: texto secundario.
-- **Logo:** espiral oro y plata sobre azul. El archivo está en `assets/logo-vepc.jpg`, dentro de esta skill. Va al cierre de videos y en la última lámina de carruseles. No se deforma ni se recolorea.
-- **Estilo:** fondo azul con degradado radial, espirales doradas y plateadas girando (eco del logo), partículas doradas, palabras clave en oro.
+- **Tipografía:** Poppins.
+  - Bold o ExtraBold: títulos.
+  - Regular: cuerpo.
+  - Roboto también sirve para el cuerpo.
+- **Composición:**
+  - logo pequeño arriba a la izquierda;
+  - contador `02/10` arriba a la derecha, en amarillo;
+  - "Desliza →" abajo a la derecha;
+  - títulos a la izquierda, con **una o dos palabras en amarillo**;
+  - listas con ✓ amarillo;
+  - círculos finos decorativos en el fondo;
+  - mucho aire alrededor.
+- **Recursos propios:**
+  - la escalera de **Cintas**, en barras de color: Blanca, Amarilla, Naranja, Verde, Azul, Marrón y Negra;
+  - foto de Arturo en círculo con aro amarillo;
+  - botón amarillo "QUIERO VIVIR EL PODER DEL CAMBIO";
+  - la web viveelpoderdelcambio.lovable.app al pie.
+- **Mensajes clave del material oficial:**
+  - "¿Y si el problema no eres tú… sino tu programación mental?"
+  - "No es falta de fuerza de voluntad. Es programación."
+  - La **Triada**: postura, enfoque y lenguaje.
+  - Las 3 áreas: armonía y desarrollo personal, integración familiar, productividad e ingresos.
+
+### Estilo de video (Reels / TikTok)
+
+- Más energía: azul real `#0A3ED6` → `#020A34` en degradado radial.
+- Espirales oro (`#F2B73D`, `#FFE08C`) y plata (`#E8EEFF`) girando como el logo, y partículas doradas.
+- Montserrat Black.
+- Subtítulos palabra por palabra, con las palabras clave en oro.
+
+### Logo
+
+Es una espiral oro y plata sobre azul. El archivo está en `assets/logo-vepc.jpg`. No se deforma, no se recolorea y no se redibuja: siempre se usa el archivo.
 
 ## Reglas que nunca se rompen
 
